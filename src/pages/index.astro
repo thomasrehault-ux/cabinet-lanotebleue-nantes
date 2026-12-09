@@ -15,8 +15,12 @@ import Layout from '../layouts/Layout.astro';
     <h1>Une trajectoire de soin <em>structurée</em> pour les troubles des conduites alimentaires.</h1>
     <p class="hero-lede">Une approche clinique intégrative qui articule, en synergie, le travail psychique, corporel et diététique. Pour comprendre et traverser l'anorexie, la boulimie, l'hyperphagie, et plus largement le mental restrictif.</p>
     <div class="hero-cta-group">
-      <a href="https://www.doctolib.fr/cabinet-pluridisciplinaire/nantes/sos-anor-grand-ouest?pid=practice-103988" class="btn-primary" target="_blank" rel="noopener">Prendre rendez-vous</a>
+      <a href="https://www.doctolib.fr/cabinet-pluridisciplinaire/nantes/sos-anor-grand-ouest?pid=practice-103988" class="btn-primary" target="_blank" rel="noopener">Réserver sur Doctolib</a>
       <a href="/parcours/" class="btn-secondary">Notre approche</a>
+    </div>
+    <div class="hero-orientation">
+      <span>Vous cherchez des informations ou un groupe de parole ?</span>
+      <a href="https://association-lanotebleue.fr/">Voir les activités de l’association</a>
     </div>
   </div>
 </section>
@@ -168,7 +172,7 @@ import Layout from '../layouts/Layout.astro';
         <div class="divider-gold"></div>
         <p>Les rendez-vous se prennent directement en ligne sur Doctolib. Vous pouvez contacter le cabinet pour un premier contact, ou cibler directement un praticien si vous savez qui vous souhaitez consulter.</p>
         <div class="rdv-cta-group">
-          <a href="https://www.doctolib.fr/cabinet-pluridisciplinaire/nantes/sos-anor-grand-ouest?pid=practice-103988" class="btn-primary btn-primary-light" target="_blank" rel="noopener">Prendre rendez-vous</a>
+          <a href="https://www.doctolib.fr/cabinet-pluridisciplinaire/nantes/sos-anor-grand-ouest?pid=practice-103988" class="btn-primary btn-primary-light" target="_blank" rel="noopener">Réserver sur Doctolib</a>
           <a href="/equipe/" class="btn-secondary btn-secondary-dark">Choisir un praticien</a>
         </div>
       </div>
@@ -188,6 +192,25 @@ import Layout from '../layouts/Layout.astro';
 </Layout>
 
 <style>
+  .hero-orientation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .35rem .7rem;
+    margin-block-start: 1.35rem;
+    padding-inline-start: .9rem;
+    border-inline-start: 2px solid currentColor;
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+  .hero-orientation a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  .hero-orientation a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
   .entry-links {
     margin-top: 1.4rem;
   }
